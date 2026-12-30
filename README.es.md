@@ -37,7 +37,7 @@ Talento lee cada CV una vez, lo deja disponible para buscar y responde lo que im
 - **Búsqueda en lenguaje natural.** «Chofer con licencia profesional y experiencia en cadena de frío» es una búsqueda completa. No hacen falta filtros ni palabras exactas.
 - **Pruebas, no solo un puntaje.** Cada requisito excluyente se marca como cumplido o no, junto a la frase del CV que lo demuestra.
 - **Finalistas, frente a frente.** Compara una terna y arma un podio con fortalezas, debilidades y el motivo de cada posición.
-- **Preguntas al CV.** Un asistente de IA responde sobre un candidato y cita la fuente.
+- **Preguntas al CV.** Un asistente de IA responde sobre un candidato y cita la fuente. Se ve en la demo; todavía no está en producción.
 - **Privado por diseño.** Los modelos corren en equipos propios: los CV no se envían a un servicio de IA externo.
 
 | Del PDF a la ficha | Búsqueda con pruebas |

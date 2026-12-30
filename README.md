@@ -37,7 +37,7 @@ Talento reads every résumé once, keeps it searchable, and answers the question
 - **Search the way you talk.** "Driver with a professional license and cold chain experience" is a complete query. No filters or exact keywords required.
 - **Evidence, not just a score.** Every must-have is marked as met or not, next to the line of the résumé that proves it.
 - **Finalists, side by side.** Compare a shortlist and get a podium with strengths, weaknesses and the reason for each position.
-- **Ask the résumé.** An AI assistant answers questions about a candidate and quotes its source.
+- **Ask the résumé.** An AI assistant answers questions about a candidate and quotes its source. Shown in the demo; not yet released to production.
 - **Private by design.** The models run on local hardware, so résumés are never sent to an external AI service.
 
 | From PDF to profile | Search with evidence |
