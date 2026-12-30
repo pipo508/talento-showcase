@@ -92,7 +92,7 @@ Measured in this demo: 60 fictional résumés on local hardware. One run, not a 
 
 ## Author
 
-Designed and built by **Jesús Verdini**, Technical Product Manager and Product Engineer, from the first conversations with its users to production.
+Designed and built by **Jesús Verdini**.
 
 [GitHub profile](https://github.com/pipo508)
 
